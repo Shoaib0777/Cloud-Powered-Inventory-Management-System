@@ -1,0 +1,14 @@
+# Compiled files
+target/
+
+# Firebase credentials (IMPORTANT - never push this!)
+**/firebase-credentials.json
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
